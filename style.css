@@ -1,0 +1,36 @@
+.card {    
+    width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+.card h1 {
+    margin-bottom: 20px;
+}
+.card p {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+.card input {
+    width: 200px;
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+.card button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007BFF;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+.card button:hover {
+    background-color: #0056b3;
+}

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Qual combustivel usar?</title>
+</head>
+<body>
+    <div class="card">
+        <h1>Qual combustivel usar?</h1>
+        <p>Digite o preço do álcool e da gasolina para saber qual é a melhor opção.</p>
+        <input class="number" type="number" id="alcool" oninput="limitar(this)" placeholder="Preço do álcool">
+        <input class="number" type="number" id="gasolina" oninput="limitar(this)" placeholder="Preço da gasolina">
+
+        <button type="button" class="btn btn-primary" onclick="executarCalculo()">Calcular</button>
+
+      <div class="mt-4 alert alert-info">
+        <strong>Resultado:</strong> <span id="relacao">Aguardando valores...</span>
+      </div>
+    </div>
+</body>
+<script src="../ErasmoAula/acao.js"></script>
+</html>
